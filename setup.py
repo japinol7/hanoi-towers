@@ -9,7 +9,7 @@ setup(
     long_description="The Towers of Hanoi",
     url='https://github.com/japinol7/hanoitowers',
     packages=['hanoitowers'],
-    python_requires='>=3.13',
+    python_requires='>=3.15',
     install_requires=['pygame-ce'],
     entry_points={
         'console_scripts': [
